@@ -1,6 +1,6 @@
 # Downscaler PSX
 
-Outil Windows (Python + Tkinter + Pillow) qui réduit des textures carrées aux résolutions PSX (512, 256, 128, 64) en interpolation **nearest neighbor**, pour garder l'aspect pixelisé.
+Outil Windows (Python + Tkinter + Pillow) qui réduit des textures carrées aux résolutions PSX (1024, 512, 256, 128, 64) en interpolation **nearest neighbor**, pour garder l'aspect pixelisé.
 
 ## Fichiers
 

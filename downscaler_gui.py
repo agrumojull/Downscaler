@@ -12,7 +12,7 @@ from PIL import Image, UnidentifiedImageError
 
 VALID_EXT = {".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff", ".webp"}
 OUTPUT_DIR = "_downscaled"
-SUPPORTED_TARGETS = (512, 256, 128, 64)
+SUPPORTED_TARGETS = (1024, 512, 256, 128, 64)
 
 # Instance unique : le menu contextuel de l'explorateur lance un processus par
 # fichier sélectionné, les suivants transmettent leurs chemins au premier.
